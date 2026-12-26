@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_outpatient_evaluation_document_personal_history_text"
+              inherit_id="mp_outpatient_evaluation.report_outpatient_evaluation_document">
+        <xpath expr="//td[@t-esc=&quot;doc.mp_appetite or ''&quot;]" position="attributes">
+            <attribute name="t-esc">doc.mp_appetite_text or ''</attribute>
+        </xpath>
+        <xpath expr="//td[@t-esc=&quot;doc.mp_sleep or ''&quot;]" position="attributes">
+            <attribute name="t-esc">doc.mp_sleep_text or ''</attribute>
+        </xpath>
+        <xpath expr="//td[@t-esc=&quot;doc.mp_bladder or ''&quot;]" position="attributes">
+            <attribute name="t-esc">doc.mp_bladder_text or ''</attribute>
+        </xpath>
+        <xpath expr="//td[@t-esc=&quot;doc.mp_bowel or ''&quot;]" position="attributes">
+            <attribute name="t-esc">doc.mp_bowel_text or ''</attribute>
+        </xpath>
+    </template>
+</odoo>

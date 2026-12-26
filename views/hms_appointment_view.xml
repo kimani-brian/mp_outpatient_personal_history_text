@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hms_appointment_form_opd_eval_personal_history_text" model="ir.ui.view">
+        <field name="name">hms.appointment.form.opd.eval.personal.history.text</field>
+        <field name="model">hms.appointment</field>
+        <field name="inherit_id" ref="mp_outpatient_evaluation.view_hms_appointment_form_opd_eval"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='personal_history']//field[@name='mp_appetite']" position="replace">
+                <field name="mp_appetite_text" string="Appetite" placeholder="e.g. Reduced for 2 weeks, early satiety"/>
+            </xpath>
+            <xpath expr="//group[@name='personal_history']//field[@name='mp_sleep']" position="replace">
+                <field name="mp_sleep_text" string="Sleep" placeholder="e.g. 4 hrs/night, wakes frequently"/>
+            </xpath>
+            <xpath expr="//group[@name='personal_history']//field[@name='mp_bladder']" position="replace">
+                <field name="mp_bladder_text" string="Bladder" placeholder="e.g. Nocturia x3, no dysuria"/>
+            </xpath>
+            <xpath expr="//group[@name='personal_history']//field[@name='mp_bowel']" position="replace">
+                <field name="mp_bowel_text" string="Bowel Habits" placeholder="e.g. Constipated, passes stool every 3 days"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
